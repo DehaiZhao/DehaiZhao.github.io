@@ -229,8 +229,26 @@ p {
         .intro {
             margin-bottom: 30px;
         }
+        .publication-year + .publication-year {
+            margin-top: 26px;
+        }
+        .publication-year-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: darken($theme-color, 15%);
+            margin: 0 0 12px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid $divider;
+        }
+        .publication-list {
+            margin-bottom: 0;
+            padding-left: 0;
+        }
         .item {
             margin-bottom: 15px;
+            &:last-child {
+                margin-bottom: 0;
+            }
         }
     }
 }

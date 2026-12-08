@@ -1,6 +1,6 @@
 {% assign publications = site.data.data.publications %}
 {% if publications %}
-<section class="section publications-section">
+<section class="section publications-section" id="publications">
 
   <h2 class="section-title">
     <span class="fa-stack fa-xs">
@@ -16,17 +16,29 @@
   </div><!--//intro-->
   {% endif %}
 
-  {% for publication in publications.papers %}
-  <div class="item">
-    {% if publication.link %}
-      <li><a href="{{ publication.link }}">{{ publication.title }}</a></li>
-    {% else %}
-      <li>{{ publication.title }}</li>
-    {% endif %}
-    <div class="publication-authors">{{ publication.authors }}</div>
-    <div class="publication-conference">{{ publication.conference }}</div>
-  </div><!--//item-->
-  {% endfor %}
+  {% if publications.papers %}
+    {% assign publication_years = publications.papers | group_by: "year" | sort: "name" | reverse %}
+    {% for year in publication_years %}
+    <div class="publication-year">
+      <h3 class="publication-year-title" id="publications-{{ year.name | default: 'undated' | escape }}">
+        {{ year.name | default: 'Year unspecified' | escape }}
+      </h3>
+      <ul class="publication-list">
+        {% for publication in year.items %}
+        <li class="item">
+          {% if publication.link %}
+            <a href="{{ publication.link }}">{{ publication.title }}</a>
+          {% else %}
+            {{ publication.title }}
+          {% endif %}
+          <div class="publication-authors">{{ publication.authors }}</div>
+          <div class="publication-conference">{{ publication.conference }}</div>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  {% endif %}
 
 </section><!--//section-->
 {% endif %}

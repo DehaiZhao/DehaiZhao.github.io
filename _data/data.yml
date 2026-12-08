@@ -158,246 +158,295 @@ publications:
     title: Publications
     intro: |
     
+    # Set year on each paper. Within a year, papers appear in the order listed here.
     papers:
       - title: "GameWeaver: Joint Video-Camera Diffusion for Automated Game World-Model Data Production"
         link: "https://arxiv.org/abs/2611.33734"
         authors: Lifan Jiang, Yifan Huang, Jixuan Zhang, Peifeng Wang, Yuying Ma, <u>Dehai Zhao</u>, Deng Cai, Boxi Wu
         conference: "arXiv:2611.33734 (2026)"
+        year: 2026
 
       - title: "DesignEvo: Recovering and Tracking Repository-Level Implemented Design Systems Across Commits"
         link: "https://arxiv.org/abs/2611.32020"
         authors: Mingyue Yuan, Jinbo Yang, Jieshan Chen, Aorui Yang, Aaron Quigley, Gelareh Mohammadi, Zhenchang Xing, Boxi Wu, <u>Dehai Zhao</u>
         conference: "arXiv:2611.32020 (2026)"
+        year: 2026
 
       - title: "Confidence vs. Competence: Misalignment in Judgment and Performance for Agentic Software Repair"
         link: "https://doi.org/10.1145/3822603"
         authors: Mingyue Yuan, Jieshan Chen, <u>Dehai Zhao</u>, Gelareh Mohammadi, Yoshifumi Kitamura, Aaron John Quigley, Qinghua Lu, Zhenchang Xing
         conference: "ACM Transactions on Software Engineering and Methodology 35(11): 1-45 (2026)"
+        year: 2026
 
       - title: "DualCast: Dual-Image Conditioned Diffusion Transformers for Digital Human E-Commerce Video Generation"
         link: "https://arxiv.org/abs/2611.05825"
         authors: Lifan Jiang, Yibo Zhao, Senlin Cheng, Bolei Xu, Xiaobo Li, Can Ye, <u>Dehai Zhao</u>, Deng Cai, Boxi Wu
         conference: "arXiv:2611.05825 (2026)"
+        year: 2026
 
       - title: "CrossPair: Unlocking Generalist Visual Transformation Learning in Image Editors"
         link: "https://arxiv.org/abs/2610.34333"
         authors: Yibo Zhao, Lifan Jiang, Senlin Cheng, Tianrun Wu, Bolei Xu, Xiaobo Li, Can Ye, Xiaofei He, <u>Dehai Zhao</u>, Boxi Wu
         conference: "arXiv:2610.34333 (2026)"
+        year: 2026
 
       - title: "CAVC: Convergence-Adaptive Audio-Visual Cache for Modality-Asymmetric Diffusion Generation"
         link: "https://arxiv.org/abs/2610.30854"
         authors: Lifan Jiang, Yibo Zhao, Senlin Cheng, Bolei Xu, Xiaobo Li, Can Ye, <u>Dehai Zhao</u>, Deng Cai, Boxi Wu
         conference: "arXiv:2610.30854 (2026)"
+        year: 2026
 
       - title: "One Evaluation Is Enough: Inversion-Free Image Editing with Trajectory Correction"
         link: "https://arxiv.org/abs/2610.30827"
         authors: Lifan Jiang, Taiyang Chen, Senlin Cheng, Bolei Xu, Xiaobo Li, Can Ye, <u>Dehai Zhao</u>, Deng Cai, Boxi Wu
         conference: "arXiv:2610.30827 (2026)"
+        year: 2026
 
       - title: "AEG-Edit: Bridging API Evolution and Code Semantics for Accurate API Usage in Code Generation"
         link: "https://doi.org/10.1145/3832783.3834415"
         authors: Yitong Lin, Haoye Tian, <u>Dehai Zhao</u>, Chao Ni, Xiaohu Yang, Xiaoxue Ren
         conference: "ASE2026: 1067-1079"
+        year: 2026
 
       - title: "An Empirical Study of Agent Skills' Downstream Utility"
         link: "https://arxiv.org/abs/2610.08875"
         authors: Yu Cheng, <u>Dehai Zhao</u>, Zhongxin Liu, Qing Huang, Zhenchang Xing, Xiaoxue Ren
         conference: "arXiv:2610.08875 (2026)"
+        year: 2026
 
       - title: "WorldWeave: Growing Persistent Geometric Worlds for Video Generation"
         link: "https://arxiv.org/abs/2609.34221"
         authors: Yifan Huang, Lifan Jiang, Qingyue Hao, Cheng Chen, Boxi Wu, Xiaoxue Ren, Xiaofei He, <u>Dehai Zhao</u>
         conference: "arXiv:2609.34221 (2026)"
+        year: 2026
 
       - title: "DeGRe: Dense-supervised Generative Reranking for Recommendation"
         link: "https://doi.org/10.1145/3770855.3818363"
         authors: Chaotian Song, Jingyao Zhang, Chenghao Chen, Zisen Sang, <u>Dehai Zhao</u>, Guodong Cao, Boxi Wu, Deng Cai, Jia Jia
         conference: "KDD2026: 7957-7966 (Applied Data Science Track, Best Paper Honorable Mention)"
+        year: 2026
 
       - title: "FedUnit: A Robust and Fair Federated Learning Framework for Malicious Client Detection and Free-Rider Contribution Evaluation"
         link: "https://doi.org/10.1016/j.asoc.2026.114982"
         authors: Leiming Chen, Hina Batool, Xingjie Zeng, <u>Dehai Zhao</u>, Yongsheng Du, Chee Wei Tan
         conference: "Applied Soft Computing 195: 114982 (2026)"
+        year: 2026
 
       - title: "AgentArcEval: An architecture evaluation method for foundation model based agents"
         link: "https://doi.org/10.1016/j.jss.2025.112656"
         authors: Qinghua Lu, <u>Dehai Zhao</u>, Yue Liu, Hao Zhang, Liming Zhu, Xiwei Xu, Angela Shi, Tristan Tan, Rick Kazman
         conference: "Journal of Systems and Software 232: 112656 (2026)"
+        year: 2026
 
       - title: "FedMTL: Adaptive multi-teacher knowledge distillation for federated continual learning"
         link: "https://doi.org/10.1016/j.knosys.2025.115160"
         authors: Leiming Chen, <u>Dehai Zhao</u>, Yongbiao Gao, Jiehan Zhou, Chee Wei Tan
         conference: "Knowledge-Based Systems 335: 115160 (2026)"
+        year: 2026
 
       - title: "FedPattern: A Communication Efficient Federated Pattern Learning Agent Framework for Cyber-Physical-Social Systems"
         link: "https://doi.org/10.1109/TCSS.2025.3634841"
         authors: Zhixiang Zhang, Zhicheng Bao, <u>Dehai Zhao</u>, Qinghua Lu, Guodong Long, Jing Jiang, Liming Zhu
         conference: "IEEE Transactions on Computational Social Systems, Early Access: 1-14 (2025)"
+        year: 2025
 
       - title: "Bridging Solidity Evolution Gaps: An LLM-Enhanced Approach for Smart Contract Compilation Error Resolution"
         link: "https://doi.org/10.1109/ICSME64153.2025.00029"
         authors: Likai Ye, Mengliang Li, <u>Dehai Zhao</u>, Jiamou Sun, Xiaoxue Ren
         conference: "ICSME2025: 223-234"
+        year: 2025
 
       - title: "SHIELDA: Structured Handling of Exceptions in LLM-Driven Agentic Workflows"
         link: "https://arxiv.org/abs/2508.07935"
         authors: Jingwen Zhou, Jieshan Chen, Qinghua Lu, <u>Dehai Zhao</u>, Liming Zhu
         conference: "arXiv:2508.07935 (2025)"
+        year: 2025
 
       - title: "Think Like an Engineer: A Neuro-Symbolic Collaboration Agent for Generative Software Requirements Elicitation and Self-Review"
         link: "https://arxiv.org/abs/2507.14969"
         authors: Sai Zhang, Zhenchang Xing, Jieshan Chen, <u>Dehai Zhao</u>, Zizhong Zhu, Xiaowang Zhang, Zhiyong Feng, Xiaohong Li
         conference: "arXiv:2507.14969 (2025)"
+        year: 2025
 
       - title: "SeeAction: Towards Reverse Engineering How-What-Where of HCI Actions from Screencasts for UI Automation"
         link: "https://doi.org/10.1109/ICSE55347.2025.00144"
         authors: <u>Dehai Zhao</u>, Zhenchang Xing, Qinghua Lu, Xiwei Xu, Liming Zhu
         conference: "ICSE2025: 463-475 (ACM SIGSOFT Distinguished Paper Award)"
+        year: 2025
 
       - title: "Privacy Meets Explainability: Managing Confidential Data and Transparency Policies in LLM-Empowered Science"
         link: "https://doi.org/10.1145/3706599.3720099"
         authors: Yashothara Shanmugarasa, Shidong Pan, Ming Ding, <u>Dehai Zhao</u>, Thierry Rakotoarivelo
         conference: "CHI Extended Abstracts 2025: 448:1-448:8"
+        year: 2025
 
       - title: "When Prompt Engineering Meets Software Engineering: CNL-P as Natural and Robust \"APIs\" for Human-AI Interaction"
         link: "https://proceedings.iclr.cc/paper_files/paper/2025/hash/17fc58b1ba92abbb72c5f457e140d851-Abstract-Conference.html"
         authors: Zhenchang Xing, Yang Liu, Zhuo Cheng, Qing Huang, <u>Dehai Zhao</u>, Daniel Sun, Chenhua Liu
         conference: "ICLR2025"
+        year: 2025
 
       - title: "Swiss Cheese Model for AI Safety: A Taxonomy and Reference Architecture for Multi-Layered Guardrails of Foundation Model Based Agents"
         link: "https://doi.org/10.1109/ICSA65012.2025.00014"
         authors: Md. Shamsujjoha, Qinghua Lu, <u>Dehai Zhao</u>, Liming Zhu
         conference: "ICSA2025: 37-48"
+        year: 2025
 
       - title: "Agent design pattern catalogue: A collection of architectural patterns for foundation model based agents"
         link: "https://doi.org/10.1016/j.jss.2024.112278"
         authors: Yue Liu, Sin Kit Lo, Qinghua Lu, Liming Zhu, <u>Dehai Zhao</u>, Xiwei Xu, Stefan Harrer, Jon Whittle
         conference: "Journal of Systems and Software 220: 112278 (2025)"
+        year: 2025
 
       - title: "A Credible and Fair Federated Learning Framework Based on Blockchain"
         link: "https://doi.org/10.1109/TAI.2024.3355362"
         authors: Leiming Chen, <u>Dehai Zhao</u>, Liping Tao, Kai Wang, Sibo Qiao, Xingjie Zeng, Chee Wei Tan
         conference: "IEEE Transactions on Artificial Intelligence 6(2): 301-316 (2025)"
+        year: 2025
 
       - title: "Evaluation-Driven Development and Operations of LLM Agents: A Process Model and Reference Architecture"
         link: "https://arxiv.org/abs/2411.13768"
         authors: Boming Xia, Qinghua Lu, Liming Zhu, Zhenchang Xing, <u>Dehai Zhao</u>, Hao Zhang
         conference: "arXiv:2411.13768 (2024)"
+        year: 2024
 
       - title: "Automated Refactoring of Non-Idiomatic Python Code With Pythonic Idioms"
         link: "https://doi.org/10.1109/TSE.2024.3420886"
         authors: Zejun Zhang, Zhenchang Xing, <u>Dehai Zhao</u>, Xiwei Xu, Liming Zhu, Qinghua Lu
         conference: "IEEE Transactions on Software Engineering 50(11): 2827-2848 (2024)"
+        year: 2024
 
       - title: "CasModaTest: A Cascaded and Model-agnostic Self-directed Framework for Unit Test Generation"
         link: "https://arxiv.org/abs/2406.15743"
         authors: Chao Ni, Xiaoya Wang, Liushan Chen, <u>Dehai Zhao</u>, Zhengong Cai, Shaohua Wang, Xiaohu Yang
         conference: "arXiv:2406.15743 (2024)"
+        year: 2024
 
       - title: "Hard to Read and Understand Pythonic Idioms? DeIdiom and Explain Them in Non-Idiomatic Equivalent Code"
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhang2024hard.pdf"
         authors: Zejun Zhang, Zhenchang Xing, <u>Dehai Zhao</u>, Qinghua Lu, Xiwei Xu, Liming Zhu
         conference: "ICSE2024 (ACM SIGSOFT Distinguished Paper Award)"
+        year: 2024
         
       - title: "FedTKD: A Trustworthy Heterogeneous Federated Learning Based on Adaptive Knowledge Distillation"
         link: "https://doi.org/10.3390/e26010096"
         authors: Leiming Chen, Weishan Zhang, Cihao Dong, <u>Dehai Zhao</u>, Xingjie Zeng, Sibo Qiao, Yichang Zhu, Chee Wei Tan
         conference: "Entropy 26(1): 96 (2024)"
+        year: 2024
 
       - title: "SeeHow: Workflow Extraction from Programming Screencasts through Action-Aware Video Analytics."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/tosem2021.pdf"
         authors: <u>Dehai Zhao</u>, Zhenchang Xing, Deheng Ye, Xiwei Xu, Liming Zhu
         conference: "ICSE2023"
+        year: 2023
 
       - title: "Distinguishing Look-Alike Innocent and Vulnerable Code by Subtle Semantic Representation Learning and Explanation."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/ni2023distinguishing.pdf"
         authors: Chao Ni, Xin Yin, Kaiwen Yang, <u>Dehai Zhao</u>, Zhenchang Xing, Xin Xia
         conference: "FSE2023"
+        year: 2023
 
       - title: "From Misuse to Mastery: Enhancing Code Generation with Knowledge-Driven AI Chaining."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/ren2023from.pdf"
         authors: Xiaoxue Ren, Xinyuan Ye, <u>Dehai Zhao</u>, Zhenchang Xing, Xiaohu Yang
         conference: "ASE2023"
+        year: 2023
 
       - title: "Silent Vulnerable Dependency Alert Prediction with Vulnerability Key Aspect Explanation"
         link: "https://doi.org/10.1109/ICSE48619.2023.00089"
         authors: Jiamou Sun, Zhenchang Xing, Qinghua Lu, Xiwei Xu, Liming Zhu, Thong Hoang, <u>Dehai Zhao</u>
         conference: "ICSE2023: 970-982"
+        year: 2023
 
       - title: "A Streaming Cloud Platform for Real-Time Video Processing on Embedded Devices."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhang2019streaming.pdf"
         authors: Weishan Zhang, Haoyun Sun, <u>Dehai Zhao</u>, Liang Xu, Xin Liu, Huansheng Ning, Jiehan Zhou, Yi Guo, Su Yang
         conference: "IEEE Transactions on Cloud Computing 9(3): 868-880 (2021)"
+        year: 2021
 
       - title: "CNN-based Multi-model Birdcall Identification on Embedded Devices."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/pan2021cnn.pdf"
         authors: Shidong Pan, <u>Dehai Zhao</u>, Weishan Zhang
         conference: "SmartIoT 2021: 245-251"
+        year: 2021
     
       - title: "Seenomaly: Vision-Based Linting of GUI Animation Effects Against Design-Don’t Guidelines."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhao2020seenomaly.pdf"
         authors: <u>Dehai Zhao</u>, Zhenchang Xing, Chunyang Chen, Xiwei Xu, Liming Zhu, Guoqiang Li, Jinshui Wang
         conference: "ICSE 2020"
+        year: 2020
         
       - title: "ActionNet: vision-based workflow action recognition from programming screencasts."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhao2019actionnet.pdf"
         authors: <u>Dehai Zhao</u>, Zhenchang Xing, Chunyang Chen, Xin Xia, Guoqiang Li
         conference: "ICSE 2019: 350-361 (ACM SIGSOFT Distinguished Paper Nomination)"
+        year: 2019
 
       - title: "Multi-source data fusion using deep learning for smart refrigerators."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhang2018multi.pdf"
         authors: Weishan Zhang, Yuanjie Zhang, Jia Zhai, <u>Dehai Zhao</u>, Liang Xu, Jiehan Zhou, Zhongwei Li, Su Yang
         conference: "Computers in Industry 95: 15-21 (2018)"
+        year: 2018
 
       - title: "An intelligent power distribution service architecture using cloud computing and deep learning techniques."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhang2018intelligent.pdf"
         authors: Weishan Zhang, Gaowa Wulan, Jia Zhai, Liang Xu, <u>Dehai Zhao</u>, Xin Liu, Su Yang, Jiehan Zhou
         conference: "J. Network and Computer Applications 103: 239-248 (2018)"
+        year: 2018
         
       - title: "Emotion Recognition from Chinese Speech for Smart Affective Services Using a Combination of SVM and DBN."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhu2017emotion.pdf"
         authors: Lianzhang Zhu, Leiming Chen, <u>Dehai Zhao</u>, Jiehan Zhou, Weishan Zhang
         conference: "Sensors 17(7): 1694 (2017)"
+        year: 2017
 
       - title: "Deep learning and SVM-based emotion recognition from Chinese speech for smart affective services."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhang2017deep.pdf"
         authors: Weishan Zhang, <u>Dehai Zhao</u>, Zhi Chai, Laurence T. Yang, Xin Liu, Faming Gong, Su Yang
         conference: "Softw., Pract. Exper. 47(8): 1127-1138 (2017)"
+        year: 2017
 
       - title: "Patching by automatically tending to hub nodes based on social trust."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/liu2016patching.pdf"
         authors: Xin Liu, Yao Wang, <u>Dehai Zhao</u>, Weishan Zhang, Leyi Shi
         conference: "Computer Standards & Interfaces 44: 94-101 (2016)"
+        year: 2016
         
       - title: "Deep Learning Based Emotion Recognition from Chinese Speech."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhang2016deep.pdf"
         authors: Weishan Zhang, <u>Dehai Zhao</u>, Xiufeng Chen, Yuanjie Zhang
         conference: "ICOST 2016: 49-58"
+        year: 2016
 
       - title: "Workload Prediction for Cloud Cluster Using a Recurrent Neural Network."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhang2016workload.pdf"
         authors: Weishan Zhang, Bo Li, <u>Dehai Zhao</u>, Faming Gong, Qinghua Lu
         conference: "IIKI 2016: 104-109"
+        year: 2016
 
       - title: "An Empirical Study on Big Video Data Processing: Architectural Styles, Issues, and Challenges."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhang2016empirical.pdf"
         authors: Weishan Zhang, Zhichao Wang, Liang Xu, <u>Dehai Zhao</u>, Faming Gong, Qinghua Lu
         conference: "IIKI 2016: 110-115"
+        year: 2016
         
       - title: "Distributed embedded deep learning based real-time video processing."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhang2016distributed.pdf"
         authors: Weishan Zhang, <u>Dehai Zhao</u>, Liang Xu, Zhongwei Li, Wenjuan Gong, Jiehan Zhou
         conference: "SMC 2016: 1945-1950"
+        year: 2016
 
       - title: "A Distributed Video Management Cloud Platform Using Hadoop."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/liu2015distributed.pdf"
         authors: Xin Liu, <u>Dehai Zhao</u>, Liang Xu, Weishan Zhang, Jijun Yin, Xiufeng Chen
         conference: "IEEE Access 3: 2637-2643 (2015)"
+        year: 2015
 
       - title: "Food Image Recognition with Convolutional Neural Networks."
         link: "https://github.com/DehaiZhao/DehaiZhao.github.io/blob/master/publications/zhang2015food.pdf"
         authors: Weishan Zhang, <u>Dehai Zhao</u>, Wenjuan Gong, Zhongwei Li, Qinghua Lu, Su Yang
         conference: "UIC/ATC/ScalCom 2015: 690-693"
+        year: 2015
         
 
 # skills:
